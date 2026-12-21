@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700;9..40,800&display=swap');
+
+body { margin: 0; background: #000; }
+a { text-decoration: none; }
+.nl:hover { color: #9DEB00 !important; }
+.ix-s:hover { color: #9DEB00 !important; }
+.ix-c:hover { color: #9DEB00 !important; }
+
+@keyframes ix-slide   { from { transform: translateX(0); }    to { transform: translateX(-50%); } }
+@keyframes ix-slide-r { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.ix-a { animation: ix-slide 40s linear infinite; }
+.ix-b { animation: ix-slide-r 32s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .ix-a, .ix-b { animation: none; } }
+.ix-sv:hover { border-color: #9DEB00 !important; }
+.ix-q:hover { color: #9DEB00 !important; }
+.ix-row:hover .ix-name { color: #9DEB00 !important; }
+.ix-card:hover .ix-ttl { color: #9DEB00 !important; }
