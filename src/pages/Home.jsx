@@ -32,11 +32,12 @@ const stats = [
 ];
 
 const services = [
-  ['Digital Marketing', ['SEO Marketing', 'Content Marketing', 'Email Marketing', 'SMM Marketing']],
-  ['Brand Identity', ['Visual Identity', 'Brand Marketing', 'Logo Design', 'Brand Messaging']],
-  ['Content Strategy', ['Strategy Optimization', 'Keyword Strategy', 'Content Audits', 'Optimized Distribution']],
-  ['Web Design', ['Responsive Design', 'Landing Page', 'Visual Design', 'Usability Testing']],
-  ['UX/UI Design', ['Interaction Design', 'Wireframing', 'Digital Production', 'Brand Design']],
+  ['Websites & Web Apps', ['Business websites', 'Web portals & dashboards', 'Online stores']],
+  ['Mobile Apps', ['Android & iOS', 'Mobile money payments', 'Push notifications']],
+  ['Custom Business Software', ['Inventory & sales systems', 'Booking & scheduling', 'Reports & analytics']],
+  ['Automation & Digitisation', ['Replace manual records', 'Connect your existing tools', 'Staff training']],
+  ['Security & Data Protection', ['Security reviews', 'Access control', 'Backups & recovery']],
+  ['Cloud & Hosting', ['Hosting & domains', 'Moving to the cloud', 'Cost-aware setup']],
 ];
 
 const projects = [
@@ -96,7 +97,7 @@ export default function Home() {
             <p style={{ margin: 0, fontSize: 32, lineHeight: 1.3, fontWeight: 500, letterSpacing: '-0.01em', maxWidth: 760 }}>
               We are a creative team dedicated to crafting innovative designs and strategies that help brands stand out and connect with their audience. At Creacust, we believe in the power of creativity to captivate audiences and build meaningful connections.
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,minmax(0,1fr))', gap: 20 }}>
+            {/* <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,minmax(0,1fr))', gap: 20 }}>
               {stats.map(([num, suffix, label]) => (
                 <div key={label} style={{ border: '1px solid #e4e4e4', borderRadius: '0 120px 0 0', padding: '28px 24px' }}>
                   <div style={{ fontSize: 48, fontWeight: 500, letterSpacing: '-0.02em', lineHeight: 1 }}>
@@ -105,7 +106,7 @@ export default function Home() {
                   <div style={{ marginTop: 14, fontSize: 14, color: '#5a5a5a' }}>{label}</div>
                 </div>
               ))}
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

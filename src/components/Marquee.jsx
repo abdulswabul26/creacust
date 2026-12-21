@@ -1,8 +1,8 @@
 const top = [
-  ['Creative Solutions', 'outline'],
-  ['Branding Agency', 'solid'],
-];
-const bottom = ['Digital', 'UI Design', 'Branding', 'Marketing', 'Business', 'SEO', 'Technology'];
+  ['Custom Software', 'outline'],
+  ['Digital Solutions', 'solid'],
+];;
+const bottom = ['Web Apps', 'Mobile Apps', 'Software', 'Cloud', 'Security', 'Automation', 'Digital'];
 
 const star = { color: '#9DEB00', paddingRight: 36 };
 
