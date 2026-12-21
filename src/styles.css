@@ -15,3 +15,20 @@ a { text-decoration: none; }
 .ix-q:hover { color: #9DEB00 !important; }
 .ix-row:hover .ix-name { color: #9DEB00 !important; }
 .ix-card:hover .ix-ttl { color: #9DEB00 !important; }
+
+@media (max-width: 900px) {
+  .hero-arrow { display: none !important; }
+}
+
+.nav-burger { display: none; }
+.nav-mobile-only { display: none; }
+
+@media (max-width: 900px) {
+  .nav-burger { display: inline-flex; }
+  .nav-cta { display: none !important; }
+  .nav-links { display: none !important; flex-basis: 100%; flex-direction: column; gap: 0 !important; padding-bottom: 12px; }
+  .nav-links[data-open="true"] { display: flex !important; }
+  .nav-links a.nl { padding: 14px 0; border-top: 1px solid #1f1f1f; font-size: 15px !important; }
+  .nav-mobile-only { display: inline-flex; align-self: flex-start; margin-top: 16px; }
+}
+

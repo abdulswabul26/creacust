@@ -5,16 +5,16 @@ import Footer from '../components/Footer.jsx';
 
 
 
-const categories = ['All', 'Branding', 'UI/UX', 'Web'];
+const categories = ['All', 'Web', 'Mobile', 'Software'];
 
 // [title, category, background, text color]
 const projects = [
-  ['UI/UX Design', 'UI/UX', '#E8C21A', '#3a2f00'],
-  ['Creative Branding', 'Branding', '#C78478', '#3a1410'],
-  ['Studio Website', 'Web', '#8ec6e0', '#0b2733'],
-  ['Brand Refresh', 'Branding', '#f0a21a', '#3a2400'],
-  ['Mobile App Design', 'UI/UX', '#e0446e', '#3a0716'],
-  ['Landing Page', 'Web', '#9DEB00', '#1a2b00'],
+  ['Company Website', 'Web', '#E8C21A', '#3a2f00'],
+  ['Online Store', 'Web', '#C78478', '#3a1410'],
+  ['Booking App', 'Mobile', '#8ec6e0', '#0b2733'],
+  ['Delivery App', 'Mobile', '#f0a21a', '#3a2400'],
+  ['Inventory System', 'Software', '#e0446e', '#3a0716'],
+  ['Admin Dashboard', 'Software', '#9DEB00', '#1a2b00'],
 ];
 
 export default function Portfolio() {
