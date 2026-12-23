@@ -4,7 +4,13 @@ import Nav from '../components/Nav.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Marquee from '../components/Marquee.jsx';
 import Footer from '../components/Footer.jsx';
+import usePageMeta from '../hooks/usePageMeta.js';
 
+usePageMeta({
+  title: 'About Creacust | Software Developer in Uganda',
+  description: 'Meet the person behind Creacust and how we build software for local businesses.',
+  path: '/about',
+});
 import Picture from '../components/Picture.jsx';
 
 

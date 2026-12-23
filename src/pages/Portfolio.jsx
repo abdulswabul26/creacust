@@ -2,6 +2,12 @@ import { useState } from 'react';
 import Nav from '../components/Nav.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Footer from '../components/Footer.jsx';
+import usePageMeta from '../hooks/usePageMeta.js';
+usePageMeta({
+  title: 'Portfolio | Creacust',
+  description: 'Selected websites, apps and software built by Creacust.',
+  path: '/portfolio',
+});
 
 
 
