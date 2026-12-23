@@ -53,12 +53,6 @@ export default function Nav() {
         </nav>
 
         <div className="nav-cta" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-          <Link to="/contact" aria-label="Get a quote" 
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 48, height: 48, borderRadius: '50%', background: '#9DEB00' }}>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M7 17L17 7M8 7h9v9" />
-            </svg>
-          </Link>
 
           <Link to="/contact" style={{ ...pill, display: 'inline-flex' }}>Get a quote</Link>
           <Link to="/contact" aria-label="Get a quote"

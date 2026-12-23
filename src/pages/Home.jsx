@@ -142,9 +142,16 @@ export default function Home() {
             </Link>
           ))}
         </div>
-        <div aria-hidden="true" style={{ marginTop: 48, display: 'flex', justifyContent: 'center', gap: 8 }}>
-          <span style={{ width: 20, height: 6, borderRadius: 3, background: '#9DEB00' }} />
-          {[0, 1, 2].map((n) => <span key={n} style={{ width: 6, height: 6, borderRadius: 3, background: '#555' }} />)}
+        <div style={{ marginTop: 'clamp(40px, 6vw, 56px)', display: 'flex', justifyContent: 'center' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <Link to="/portfolio" style={pill}>View all projects</Link>
+            <Link to="/portfolio" aria-label="View all projects"
+              style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 48, height: 48, borderRadius: '50%', background: '#9DEB00' }}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M8 7h9v9" />
+              </svg>
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -155,7 +162,7 @@ export default function Home() {
             <div style={{ flex: '1 1 min(320px, 100%)', display: 'flex', flexDirection: 'column', gap: 20 }}>
               <span style={{ ...tag, alignSelf: 'flex-start', padding: '6px 14px' }}>Testimonial</span>
               <h2 style={{ margin: 0, fontSize: 'clamp(26px, 3.6vw, 38px)', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: 1.15 }}>
-                Trusted by 32,000+ customers feedback worldwide
+                Trusted by 100+ customers feedback 
               </h2>
             </div>
             <div style={{ flex: '1 1 min(400px, 100%)', display: 'flex', flexDirection: 'column', gap: 28 }}>
@@ -170,15 +177,15 @@ export default function Home() {
                   style={{ width: 52, height: 52, borderRadius: '50%', flexShrink: 0 }}
                 />
                 <div>
-                  <div style={{ fontSize: 16, fontWeight: 700 }}>Aria Joey</div>
+                  <div style={{ fontSize: 16, fontWeight: 700 }}>Wani Michael Abe</div>
                   <div style={{ marginTop: 3, fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#5a5a5a' }}>Developer</div>
                 </div>
               </div>
             </div>
           </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px 32px', alignItems: 'center', justifyContent: 'space-between', color: '#6a6a6a', fontSize: 'clamp(16px, 2.2vw, 24px)', fontWeight: 700, letterSpacing: '-0.02em' }}>
+          {/* <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px 32px', alignItems: 'center', justifyContent: 'space-between', color: '#6a6a6a', fontSize: 'clamp(16px, 2.2vw, 24px)', fontWeight: 700, letterSpacing: '-0.02em' }}>
             {clients.map((c) => <span key={c}>{c}</span>)}
-          </div>
+          </div> */}
         </div>
       </section>
 

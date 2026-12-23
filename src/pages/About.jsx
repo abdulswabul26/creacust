@@ -5,6 +5,8 @@ import PageHero from '../components/PageHero.jsx';
 import Marquee from '../components/Marquee.jsx';
 import Footer from '../components/Footer.jsx';
 
+import Picture from '../components/Picture.jsx';
+
 
 
 const pill = {
@@ -88,9 +90,14 @@ export default function About() {
 
       {/* Intro */}
       <section style={{ maxWidth: 1320, margin: '0 auto', padding: '96px 32px 40px', display: 'flex', flexWrap: 'wrap', gap: '48px 72px', alignItems: 'center' }}>
-        <div style={{ flex: '1 1 400px', aspectRatio: '1 / 1.02', maxWidth: 600, borderRadius: 20, background: 'linear-gradient(160deg,#d9a24a,#7b4b2e)', color: '#2b1a08', fontSize: 13, fontWeight: 700, padding: 20, boxSizing: 'border-box' }}>
-          Photo: two designers reviewing work
-        </div>
+        <Picture
+  src="/images/office-team.jpg"
+  alt="The creacust team working together"
+  label="Photo: team working together"
+  bg="linear-gradient(160deg,#d9a24a,#7b4b2e)"
+  fg="#2b1a08"
+  style={{ flex: '1 1 min(400px, 100%)', aspectRatio: '1 / 1.02', maxWidth: 600, width: '100%', borderRadius: 20 }}
+/>
         <div style={{ flex: '1 1 400px', display: 'flex', flexDirection: 'column', gap: 28 }}>
           <h2 style={{ margin: 0, fontSize: 56, fontWeight: 500, letterSpacing: '-0.03em', lineHeight: 1.08 }}>
             Innovating minds are discovering a better future!
@@ -175,7 +182,7 @@ export default function About() {
       <Marquee />
 
       {/* Team */}
-      <section style={{ maxWidth: 1376, margin: '96px auto 0', padding: '0 24px' }}>
+      {/* <section style={{ maxWidth: 1376, margin: '96px auto 0', padding: '0 24px' }}>
         <div style={{ background: '#fff', color: '#0a0a0a', borderRadius: 28, padding: '72px 48px 64px', display: 'flex', flexDirection: 'column', gap: 64 }}>
           <div style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24 }}>
             <span style={tag}>Our expertise</span>
@@ -206,7 +213,36 @@ export default function About() {
             {clients.map((c) => <span key={c}>{c}</span>)}
           </div>
         </div>
-      </section>
+      </section> */}
+      <section style={{ maxWidth: 1376, margin: 'clamp(64px, 8vw, 96px) auto 0', padding: '0 clamp(12px, 2vw, 24px)' }}>
+  <div style={{ background: '#fff', color: '#0a0a0a', borderRadius: 28, padding: 'clamp(40px, 6vw, 72px) clamp(20px, 4vw, 48px)', display: 'flex', flexWrap: 'wrap', gap: '40px clamp(32px, 6vw, 72px)', alignItems: 'center' }}>
+    <Picture
+      src="/images/founder.jpg"
+      alt="Founder of creacust"
+      label="Your photo"
+      bg="#8ec6e0"
+      fg="#0b2733"
+      pad={14}
+      style={{ flex: '1 1 min(320px, 100%)', maxWidth: 420, width: '100%', aspectRatio: '3 / 4', borderRadius: 16 }}
+    />
+    <div style={{ flex: '1 1 min(380px, 100%)', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 24 }}>
+      <span style={tag}>Meet the founder</span>
+      <h2 style={{ margin: 0, fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: 1.15 }}>
+        Hi, I’m Sserunjogi Abdul Swabul. I build software for businesses in Uganda.
+      </h2>
+      <p style={{ margin: 0, fontSize: 16, lineHeight: 1.65, color: '#3d3d3d', maxWidth: 520 }}>
+        Creacust is a one-person studio, so when you work with us you deal directly with the person building your project, from the first call to launch and after. I take on a limited number of projects at a time, so each one gets proper attention.
+      </p>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+        <Link to="/contact" style={pill}>Let’s work together</Link>
+        <Link to="/contact" aria-label="Let’s work together"
+          style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 48, height: 48, borderRadius: '50%', background: '#000' }}>
+          {arrow('#9DEB00')}
+        </Link>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* FAQ */}
       <section style={{ maxWidth: 880, margin: '0 auto', padding: '120px 32px' }}>

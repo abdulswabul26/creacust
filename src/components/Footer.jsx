@@ -11,9 +11,9 @@ const CONTACT = {
 
 // TODO: replace each href with the real profile link
 const socials = [
-  ['LinkedIn', '#'],
-  ['GitHub', '#'],
-  ['Twitter', '#'],
+  ['LinkedIn', 'https://www.linkedin.com/'],
+  ['GitHub', 'https://github.com/'],
+  ['Twitter', 'https://x.com/'],
   ['WhatsApp', 'https://wa.me/+256744305753'],
 ];
 
