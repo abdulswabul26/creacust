@@ -3,9 +3,9 @@ import Marquee from './Marquee.jsx';
 
 // TODO: replace these placeholders with creacust's real details
 const CONTACT = {
-  email: 'hello@creacust.com',
-  phone: '+256 000 000 000',
-  phoneLink: '+256000000000',
+  email: 'admin@creacust.com',
+  phone: '+256 779 699 176',
+  phoneLink: '+256779699176',
   address: ['Kampala,', 'Uganda'],
 };
 
@@ -14,7 +14,7 @@ const socials = [
   ['LinkedIn', '#'],
   ['GitHub', '#'],
   ['Twitter', '#'],
-  ['WhatsApp', '#'],
+  ['WhatsApp', 'https://wa.me/+256744305753'],
 ];
 
 const label = { fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#a1a1a1' };
@@ -77,7 +77,7 @@ export default function Footer() {
       <div style={{ borderTop: '1px solid #1f1f1f' }}>
         <div style={{ maxWidth: 1320, margin: '0 auto', padding: '28px clamp(20px, 4vw, 32px)', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
           <div style={{ fontSize: 30, fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1 }}>
-            CREACUS<span style={{ color: '#9DEB00' }}>T</span>
+            CREA<span style={{ color: '#9DEB00' }}>CUST</span>
           </div>
           <div style={{ fontSize: 13, fontWeight: 500, color: '#a1a1a1' }}>
             © {new Date().getFullYear()} Creacust. All rights reserved.

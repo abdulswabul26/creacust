@@ -5,7 +5,7 @@ import Footer from '../components/Footer.jsx';
 
 
 
-const serviceOptions = ['Digital Marketing', 'Brand Identity', 'Content Strategy', 'Web Design', 'UX/UI Design'];
+const serviceOptions = ['Websites & Web Apps', 'Mobile Apps', 'Custom Business Software', 'Automation & Digitisation', 'Security & Data Protection', 'Cloud & Hosting'];
 
 const label = { fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#a1a1a1' };
 const big = { color: '#fff', fontSize: 22, fontWeight: 500 };
@@ -57,16 +57,16 @@ export default function Contact() {
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <div style={label}>Send us email</div>
-            <a href="mailto:info@example.com" style={{ ...big, textTransform: 'uppercase' }}>info@example.com</a>
+            <a href="mailto:info@example.com" style={{ ...big, textTransform: 'uppercase' }}>admin@creacust.com</a>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <div style={label}>Looking for project</div>
-            <a href="tel:+15284567592" style={big}>(528) 456-7592</a>
+            <a href="tel:+256779699176" style={big}>(256) 779-699176</a>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <div style={label}>Visit our location</div>
             <div style={{ ...big, lineHeight: 1.4, textTransform: 'uppercase' }}>
-              410 Sandtown,<br />California 94001,<br />USA
+              City Centre,<br /> Kampala,<br />Uganda
             </div>
           </div>
         </div>

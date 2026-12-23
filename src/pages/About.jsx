@@ -35,23 +35,28 @@ const stats = [
 
 const services = [
   {
-    title: 'Digital Marketing',
-    text: 'Custom website development, social media marketing, campaigns and product strategy, sales and marketing.',
+    title: 'Websites & Web Apps',
+    text: 'From company sites to full web platforms, we build things that load fast, look sharp on a phone and are easy for your team to update.',
     icon: (<><path d="M6 20l24-10v28L6 28z" /><path d="M12 28l3 11h6l-3-9M36 17c3 1.5 5 4 5 7s-2 5.5-5 7" /></>),
   },
   {
-    title: 'Brand Identity',
-    text: 'Logo systems, visual identity and brand messaging that make your company recognisable everywhere.',
+    title: 'Mobile Apps',
+    text: 'Apps for Android and iPhone that make it simple for your customers to order, book and pay from wherever they are.',
     icon: (<><rect x="5" y="9" width="38" height="30" rx="3" /><path d="M14 30l6-12 4 8 3-5 7 9M14 16h8" /></>),
   },
   {
-    title: 'Content Strategy',
-    text: 'Keyword strategy, content audits and optimised distribution that put the right story in front of the right people.',
+    title: 'Custom Business Software',
+    text: 'If a spreadsheet or an off-the-shelf tool no longer fits how you work, we build a system made for your process.',
     icon: (<><path d="M12 6h18l8 8v28H12z" /><path d="M30 6v8h8M18 22h14M18 29h14M18 36h8" /></>),
   },
   {
-    title: 'Web Design',
-    text: 'Responsive, accessible websites and landing pages, designed around your users and tested before launch.',
+    title: 'Automation & Digitisation',
+    text: 'We move paper-based and manual routines onto simple digital tools, so your team spends less time on admin.',
+    icon: (<><rect x="5" y="8" width="38" height="26" rx="3" /><path d="M5 16h38M17 42h14M24 34v8M11 12h.01M16 12h.01" /></>),
+  },
+  {
+    title: 'Security & Data Protection',
+    text: 'We check your systems for weak points, fix them, and set up the safeguards that keep customer data safe.   ',
     icon: (<><rect x="5" y="8" width="38" height="26" rx="3" /><path d="M5 16h38M17 42h14M24 34v8M11 12h.01M16 12h.01" /></>),
   },
 ];
@@ -122,7 +127,7 @@ export default function About() {
             <p style={{ margin: 0, fontSize: 32, lineHeight: 1.3, fontWeight: 500, letterSpacing: '-0.01em', maxWidth: 760 }}>
               We are a creative team dedicated to crafting innovative designs and strategies that help brands stand out and connect with their audience. At Creacust, we believe in the power of creativity to captivate audiences and build meaningful connections.
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,minmax(0,1fr))', gap: 20 }}>
+            {/* <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,minmax(0,1fr))', gap: 20 }}>
               {stats.map(([num, suffix, label]) => (
                 <div key={label} style={{ border: '1px solid #e4e4e4', borderRadius: '0 120px 0 0', padding: '28px 24px' }}>
                   <div style={{ fontSize: 48, fontWeight: 500, letterSpacing: '-0.02em', lineHeight: 1 }}>
@@ -131,7 +136,7 @@ export default function About() {
                   <div style={{ marginTop: 14, fontSize: 14, color: '#5a5a5a' }}>{label}</div>
                 </div>
               ))}
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

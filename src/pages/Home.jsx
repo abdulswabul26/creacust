@@ -63,12 +63,6 @@ export default function Home() {
           style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}
         />
         <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.72))', pointerEvents: 'none' }} />
-        <button type="button" className="hero-arrow" aria-label="Previous slide" style={{ ...circleBtn, left: 20 }}>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg>
-        </button>
-        <button type="button" className="hero-arrow" aria-label="Next slide" style={{ ...circleBtn, right: 20 }}>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-        </button>
         <div style={{ position: 'relative', maxWidth: 900, padding: 'clamp(64px, 10vw, 96px) clamp(20px, 4vw, 32px)', textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
           <div style={{ fontSize: 14, fontWeight: 500, letterSpacing: '.04em' }}>Creative Digital Agency</div>
           <h1 style={{ margin: 0, fontSize: 'clamp(40px, 9vw, 80px)', fontWeight: 500, letterSpacing: '-0.035em', lineHeight: 1.02 }}>
@@ -166,7 +160,7 @@ export default function Home() {
             </div>
             <div style={{ flex: '1 1 min(400px, 100%)', display: 'flex', flexDirection: 'column', gap: 28 }}>
               <p style={{ margin: 0, fontSize: 'clamp(17px, 2.2vw, 21px)', lineHeight: 1.5, color: '#3d3d3d' }}>
-                “Creacust is far more than just a service provider. They’re a true extension of our team. Their customized marketing strategies have not only driven remarkable sales growth.”
+                “Creacust is more than just a service provider; they are a true extension of our team. Their tailored marketing strategies have helped us strengthen our brand presence, reach the right audience, and achieve remarkable business growth.”
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
                 <Picture
