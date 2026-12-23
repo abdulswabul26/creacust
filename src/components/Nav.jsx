@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
+import Picture from '../components/Picture.jsx';
+
 const links = [
   ['Home', '/'],
   ['About', '/about'],
@@ -24,10 +26,16 @@ export default function Nav() {
 
   return (
     <header style={{ position: 'sticky', top: 0, zIndex: 50, background: '#000', borderBottom: '1px solid #1f1f1f' }}>
-      <div style={{ maxWidth: 1320, margin: '0 auto', padding: '14px clamp(20px, 4vw, 32px)', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '8px 32px' }}>
+      <div style={{ maxWidth: 1320, margin: '0 auto', padding: '14px clamp(20px, 4vw, 32px)', display: 'flex', flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '8px 32px' }}>
         <Link to="/" aria-label="Creacust home"
-          style={{ color: '#fff', fontSize: 'clamp(24px, 4vw, 30px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1 }}>
-          CREA<span style={{ color: '#9DEB00' }}>CUST</span>
+          style={{ display: 'inline-flex', alignItems: 'center', gap: 5, color: '#fff', fontSize: 'clamp(24px, 4vw, 30px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1 }}>
+          <img
+            src="/images/Logo-big.png"
+            width="100"
+            height="100"
+            style={{ display: 'block', height: 'clamp(28px, 5vw, 40px)', width: 'auto' }}
+          />
+          <span>CREA<span style={{ color: '#9DEB00' }}>CUST</span></span>
         </Link>
 
         <button type="button" className="nav-burger"
