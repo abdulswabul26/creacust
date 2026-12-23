@@ -3,11 +3,11 @@ import Nav from '../components/Nav.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Footer from '../components/Footer.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
-usePageMeta({
-  title: 'Contact Creacust | Get a Quote',
-  description: 'Tell us about your project and get a quote for your website, app or software.',
-  path: '/contact',
-});
+// usePageMeta({
+//   title: 'Contact Creacust | Get a Quote',
+//   description: 'Tell us about your project and get a quote for your website, app or software.',
+//   path: '/contact',
+// });
 
 
 const serviceOptions = ['Websites & Web Apps', 'Mobile Apps', 'Custom Business Software', 'Automation & Digitisation', 'Security & Data Protection', 'Cloud & Hosting'];

@@ -4,11 +4,11 @@ import PageHero from '../components/PageHero.jsx';
 import Marquee from '../components/Marquee.jsx';
 import Footer from '../components/Footer.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
-usePageMeta({
-  title: 'Services | Web, Mobile & Custom Software | Creacust',
-  description: 'Websites, mobile apps, custom business software, automation, security and cloud hosting.',
-  path: '/services',
-});
+// usePageMeta({
+//   title: 'Services | Web, Mobile & Custom Software | Creacust',
+//   description: 'Websites, mobile apps, custom business software, automation, security and cloud hosting.',
+//   path: '/services',
+// });
 
 const services = [
   {

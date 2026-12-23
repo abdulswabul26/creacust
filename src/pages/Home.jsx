@@ -5,11 +5,11 @@ import Footer from '../components/Footer.jsx';
 import Picture from '../components/Picture.jsx';
 import usePageMeta from '../hooks/usePageMeta.js';
 
-usePageMeta({
-  title: 'Creacust | Custom Software, Web & Mobile Apps in Uganda',
-  description: 'Creacust builds custom software, websites and mobile apps for businesses in Uganda.',
-  path: '/',
-});
+// usePageMeta({
+//   title: 'Creacust | Custom Software, Web & Mobile Apps in Uganda',
+//   description: 'Creacust builds custom software, websites and mobile apps for businesses in Uganda.',
+//   path: '/',
+// });
 
 const pill = {
   display: 'inline-flex', alignItems: 'center', height: 48, padding: '0 26px',
